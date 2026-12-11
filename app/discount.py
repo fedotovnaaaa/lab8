@@ -1,4 +1,5 @@
 def final_price(amount: int) -> int:
+    """Финальная цена"""
     if amount <= 0:
         raise ValueError("Amount must be positive")
 
